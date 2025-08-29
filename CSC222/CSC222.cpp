@@ -6,18 +6,14 @@ using namespace std;
 
 int main()
 {
-	char first, middle, last;
-	first = 'N';
-	middle = 'O';
-	last = 'G';
+	string name, address, phonenum;
+	name = "NOSG";
+	address = "308 Negra Arroyo Lane, Albuquerque, New Mexico, 87104";
+	phonenum = "867-5309";
 	//I have a hyphenated middle name so it should be NO-SG but yeah lol
-	cout << first << middle << last << endl;
-	cout << "Whats your name?" << endl;
-	int a;
-	cin >> a;
-	//cout << a << endl
-	cout << "Thats not your name I know you name so nice to meet you John Com sci" << endl;
-	
+	cout << name  << endl;
+	cout << address << endl;
+	cout << phonenum << endl;
 
 
 	return 0;
